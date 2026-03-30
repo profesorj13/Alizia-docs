@@ -1,0 +1,88 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Alizia",
+  "theme": "quill",
+  "colors": {
+    "primary": "#7C3AED",
+    "light": "#A78BFA",
+    "dark": "#5B21B6"
+  },
+  "favicon": "/images/favicon.svg",
+  "logo": {
+    "light": "/images/favicon.svg",
+    "dark": "/images/favicon.svg"
+  },
+  "appearance": {
+    "default": "light"
+  },
+  "seo": {
+    "indexing": "navigated"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Producto",
+        "groups": [
+          {
+            "group": "Alizia",
+            "pages": ["index", "identity"]
+          },
+          {
+            "group": "Producto",
+            "pages": ["producto/modularizacion", "producto/roadmap", "producto/metricas"]
+          }
+        ]
+      },
+      {
+        "tab": "Epicas",
+        "groups": [
+          {
+            "group": "Sistema",
+            "pages": [
+              "epicas/roles-y-accesos/overview",
+              "epicas/onboarding/overview",
+              "epicas/integracion/overview",
+              "epicas/asistente-ia/overview",
+              "epicas/dashboard/overview",
+              "epicas/cosmos/overview",
+              "epicas/whatsapp/overview"
+            ]
+          },
+          {
+            "group": "Planificación",
+            "pages": [
+              "epicas/documento-de-coordinacion/overview",
+              "epicas/planificacion-docente/overview"
+            ]
+          },
+          {
+            "group": "Contenido",
+            "pages": ["epicas/contenido/overview"]
+          },
+          {
+            "group": "Aprendizaje adaptativo",
+            "pages": ["epicas/aprendizaje-adaptativo/overview"]
+          },
+          {
+            "group": "Inclusión",
+            "pages": [
+              "epicas/inclusion/overview",
+              "epicas/inclusion/spec",
+              "epicas/inclusion/valija"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Tracking",
+        "groups": [
+          {
+            "group": "Analytics",
+            "pages": ["tracking"]
+          }
+        ]
+      }
+    ]
+  },
+  "footerSocials": {}
+}

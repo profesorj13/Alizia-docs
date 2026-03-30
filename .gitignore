@@ -1,0 +1,15 @@
+# Inputs crudos
+epicas/inclusion/inputs/
+flujo-alizia-2026-03-05.wav
+flujo-alizia-2026-03-05.md
+
+# Repos de código (viven en sus propios repos)
+repos-educabot/
+
+# Sistema
+.DS_Store
+snippets/
+
+# Claude Code
+CLAUDE.md
+.claude/
