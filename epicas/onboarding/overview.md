@@ -35,10 +35,10 @@ Un usuario nuevo necesita completar su perfil y entender la plataforma antes de 
 
 ## Decisiones de cada cliente
 
-<Warning>
-- Los datos requeridos en el onboarding pueden variar por provincia
-- El contenido del product tour depende de las funcionalidades habilitadas para cada cliente
-</Warning>
+> **Atención**
+>
+> - Los datos requeridos en el onboarding pueden variar por provincia
+> - El contenido del product tour depende de las funcionalidades habilitadas para cada cliente
 
 ## Decisiones tecnicas
 

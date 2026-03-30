@@ -7,15 +7,15 @@ description: "Canal de WhatsApp para interaccion con Alizia fuera de la platafor
 
 ## Problema
 
-{/* TODO: pendiente de definicion con mas contexto */}
+<!-- TODO: pendiente de definicion con mas contexto -->
 
 ## Objetivos
 
-{/* TODO */}
+<!-- TODO -->
 
 ## Alcance MVP
 
-{/* TODO */}
+<!-- TODO -->
 
 ## Sub-epicas
 
@@ -32,9 +32,9 @@ description: "Canal de WhatsApp para interaccion con Alizia fuera de la platafor
 
 ## Decisiones de cada cliente
 
-<Warning>
-- Pendiente definir el alcance funcional del canal
-</Warning>
+> **Atención**
+>
+> - Pendiente definir el alcance funcional del canal
 
 ## Referencias
 

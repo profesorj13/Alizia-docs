@@ -57,10 +57,10 @@ Los docentes planifican sus clases sin una conexion clara con lo acordado a nive
 
 ## Decisiones de cada cliente
 
-<Warning>
-- Los tipos de actividad disponibles por momento se definen con cada equipo pedagogico provincial
-- El formato y profundidad de la bitacora de cotejo requiere validacion
-</Warning>
+> **Atención**
+>
+> - Los tipos de actividad disponibles por momento se definen con cada equipo pedagogico provincial
+> - El formato y profundidad de la bitacora de cotejo requiere validacion
 
 ## Decisiones tecnicas
 

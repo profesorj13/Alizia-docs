@@ -85,9 +85,9 @@ La relación entre necesidades del alumno y dispositivos recomendados se estruct
 | **Acceso tecnología** | — | Pen reader | Teclado CLEVY | — | — |
 | **Comunicación** | — | — | Pulsador botón | — | — |
 
-<Warning>
-Esta matriz es una guía. En el MVP, la recomendación se basa en prompt engineering: Alizia recibe la descripción de todos los dispositivos y cruza actividad + necesidad para recomendar. En versiones futuras se implementará una matriz codificada como fallback + IA como capa inteligente.
-</Warning>
+> **Atención**
+>
+> Esta matriz es una guía. En el MVP, la recomendación se basa en prompt engineering: Alizia recibe la descripción de todos los dispositivos y cruza actividad + necesidad para recomendar. En versiones futuras se implementará una matriz codificada como fallback + IA como capa inteligente.
 
 ## Sistema QR
 

@@ -67,7 +67,7 @@ Esto transforma a Alizia de producto a **infraestructura para ministerios**: el 
 
 #### Requisitos para módulos de terceros
 
-{/* TODO: definir requisitos técnicos y de calidad para módulos externos */}
+<!-- TODO: definir requisitos técnicos y de calidad para módulos externos -->
 
 - Alineación con la estructura curricular del cliente
 - Respetar los permisos y roles del sistema
@@ -113,7 +113,7 @@ No todo en Alizia es un módulo. El **core** son las épicas que hacen funcionar
 
 Cada organización (ministerio/provincia) define qué módulos tiene activos. Esta configuración vive en [Cosmos](/epicas/cosmos/overview) como feature flags.
 
-{/* TODO: definir si la habilitación es binaria (on/off) o tiene niveles de granularidad por módulo */}
+<!-- TODO: definir si la habilitación es binaria (on/off) o tiene niveles de granularidad por módulo -->
 
 ---
 *Última actualización: 2026-03-27*

@@ -44,10 +44,10 @@ Los docentes necesitan recursos didacticos (fichas de catedra, guias de lectura,
 
 ## Decisiones de cada cliente
 
-<Warning>
-- Los tipos de recurso disponibles se definen con cada equipo pedagogico provincial
-- Si se permite o no que el docente suba fuentes propias es decision de cada provincia
-</Warning>
+> **Atención**
+>
+> - Los tipos de recurso disponibles se definen con cada equipo pedagogico provincial
+> - Si se permite o no que el docente suba fuentes propias es decision de cada provincia
 
 ## Decisiones tecnicas
 

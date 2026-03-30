@@ -42,9 +42,9 @@ Coordinadores y docentes no tienen un lugar unico donde ver el estado de sus doc
 
 ## Decisiones de cada cliente
 
-<Warning>
-- Que informacion se muestra en el dashboard puede variar segun el rol y la provincia
-</Warning>
+> **Atención**
+>
+> - Que informacion se muestra en el dashboard puede variar segun el rol y la provincia
 
 ## Decisiones tecnicas
 

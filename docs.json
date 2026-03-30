@@ -74,6 +74,19 @@
         ]
       },
       {
+        "tab": "Decisiones",
+        "groups": [
+          {
+            "group": "Decisiones pendientes",
+            "pages": [
+              "decisiones/index",
+              "decisiones/observaciones-cantidad-clases",
+              "decisiones/generacion-objetivos-actividades-llm"
+            ]
+          }
+        ]
+      },
+      {
         "tab": "Tracking",
         "groups": [
           {

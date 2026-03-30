@@ -43,10 +43,10 @@ La plataforma opera con multiples roles (coordinador, docente, y potencialmente 
 
 ## Decisiones de cada cliente
 
-<Warning>
-- Los roles adicionales a coordinador y docente dependen de cada provincia
-- El modelo de permisos sobre el documento de coordinacion (quien edita, quien solo visualiza) es decision de cada cliente
-</Warning>
+> **Atención**
+>
+> - Los roles adicionales a coordinador y docente dependen de cada provincia
+> - El modelo de permisos sobre el documento de coordinacion (quien edita, quien solo visualiza) es decision de cada cliente
 
 ## Decisiones tecnicas
 

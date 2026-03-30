@@ -42,9 +42,9 @@ Los docentes y coordinadores necesitan producir documentos y planificaciones ali
 
 ## Decisiones del cliente
 
-<Warning>
-- La customizacion por cliente (tono, limites, fuentes permitidas) requiere definicion por provincia
-</Warning>
+> **Atención**
+>
+> - La customizacion por cliente (tono, limites, fuentes permitidas) requiere definicion por provincia
 
 ## Decisiones tecnicas
 

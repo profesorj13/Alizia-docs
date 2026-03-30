@@ -19,7 +19,7 @@ El docente tiene información valiosa sobre cómo le fue a cada alumno en cada c
 
 ## Alcance MVP
 
-{/* TODO: definir alcance MVP cuando se priorice esta épica */}
+<!-- TODO: definir alcance MVP cuando se priorice esta épica -->
 
 ### Incluye (propuesta)
 
@@ -53,7 +53,7 @@ El docente tiene información valiosa sobre cómo le fue a cada alumno en cada c
 
 ## Decisiones técnicas
 
-{/* TODO: definir cuando se priorice */}
+<!-- TODO: definir cuando se priorice -->
 
 ## Referencias
 

@@ -48,10 +48,10 @@ Los equipos de docentes necesitan documentos complejos (como el itinerario del a
 
 ## Decisiones de cada cliente.
 
-<Warning>
-- Las estrategias metodologicas disponibles (proyecto, taller, ateneo, laboratorio). Ademas requieren validacion con cada equipo pedagogico provincial
-- El nivel de edicion que tiene el docente sobre el documento del coordinador es decisión de cada provincia.
-</Warning>
+> **Atención**
+>
+> - Las estrategias metodologicas disponibles (proyecto, taller, ateneo, laboratorio). Ademas requieren validacion con cada equipo pedagogico provincial
+> - El nivel de edicion que tiene el docente sobre el documento del coordinador es decisión de cada provincia.
 
 ## Decisiones tecnicas
 

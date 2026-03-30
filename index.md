@@ -52,21 +52,21 @@ Los módulos se potencian entre sí y permiten que terceros construyan solucione
 
 | Epica | Descripcion | Estado |
 |-------|-------------|--------|
-| **[Roles y accesos](/epicas/roles-y-accesos/overview)** | Autenticacion, roles, permisos y asignacion organizacional | {/* TODO: definir estado */} |
-| **[Onboarding](/epicas/onboarding/overview)** | Carga de datos iniciales y product tour | {/* TODO: definir estado */} |
-| **[Integracion](/epicas/integracion/overview)** | Importacion de datos y estructura curricular | {/* TODO: definir estado */} |
-| **[Asistente IA](/epicas/asistente-ia/overview)** | Motor de generacion, edicion y asistencia transversal | {/* TODO: definir estado */} |
-| **[Dashboard](/epicas/dashboard/overview)** | Estado de documentos, cursos y notificaciones | {/* TODO: definir estado */} |
-| **[Cosmos](/epicas/cosmos/overview)** | Personalización por cliente: identidad visual, feature flags, nomenclatura | {/* TODO: definir estado */} |
-| **[WhatsApp](/epicas/whatsapp/overview)** | Comportamiento y conexion del canal WhatsApp | {/* TODO: definir estado */} |
+| **[Roles y accesos](/epicas/roles-y-accesos/overview)** | Autenticacion, roles, permisos y asignacion organizacional | <!-- TODO: definir estado --> |
+| **[Onboarding](/epicas/onboarding/overview)** | Carga de datos iniciales y product tour | <!-- TODO: definir estado --> |
+| **[Integracion](/epicas/integracion/overview)** | Importacion de datos y estructura curricular | <!-- TODO: definir estado --> |
+| **[Asistente IA](/epicas/asistente-ia/overview)** | Motor de generacion, edicion y asistencia transversal | <!-- TODO: definir estado --> |
+| **[Dashboard](/epicas/dashboard/overview)** | Estado de documentos, cursos y notificaciones | <!-- TODO: definir estado --> |
+| **[Cosmos](/epicas/cosmos/overview)** | Personalización por cliente: identidad visual, feature flags, nomenclatura | <!-- TODO: definir estado --> |
+| **[WhatsApp](/epicas/whatsapp/overview)** | Comportamiento y conexion del canal WhatsApp | <!-- TODO: definir estado --> |
 
 ### Módulos
 
 | Epica | Descripcion | Estado |
 |-------|-------------|--------|
-| **[Documento de coordinacion](/epicas/documento-de-coordinacion/overview)** | Asistente de creacion, editor y flujo de estados | {/* TODO: definir estado */} |
-| **[Planificacion docente](/epicas/planificacion-docente/overview)** | Plan de clase, momentos didacticos e incorporacion de fuentes | {/* TODO: definir estado */} |
-| **[Contenido](/epicas/contenido/overview)** | Biblioteca y creacion de contenido educativo | {/* TODO: definir estado */} |
+| **[Documento de coordinacion](/epicas/documento-de-coordinacion/overview)** | Asistente de creacion, editor y flujo de estados | <!-- TODO: definir estado --> |
+| **[Planificacion docente](/epicas/planificacion-docente/overview)** | Plan de clase, momentos didacticos e incorporacion de fuentes | <!-- TODO: definir estado --> |
+| **[Contenido](/epicas/contenido/overview)** | Biblioteca y creacion de contenido educativo | <!-- TODO: definir estado --> |
 | **[Aprendizaje adaptativo](/epicas/aprendizaje-adaptativo/overview)** | Disponibilizar actividades, seguimiento del progreso y adaptación de propuestas | Horizonte |
 | **[Inclusión](/epicas/inclusion/overview)** | Adaptaciones para alumnos con desafíos | Horizonte |
 
@@ -74,10 +74,10 @@ Los módulos se potencian entre sí y permiten que terceros construyan solucione
 
 | Archivo | Contenido |
 |---------|-----------|
-| `overview.mdx` | Vision general de la epica |
-| `spec.mdx` | Especificacion funcional detallada |
-| `historias.mdx` | Historias de usuario y tickets |
-| `decisiones.mdx` | Decisiones de diseno/producto |
+| `overview.md` | Vision general de la epica |
+| `spec.md` | Especificacion funcional detallada |
+| `historias.md` | Historias de usuario y tickets |
+| `decisiones.md` | Decisiones de diseno/producto |
 
 ## Arquitectura tecnica
 
@@ -91,7 +91,7 @@ Los módulos se potencian entre sí y permiten que terceros construyan solucione
 
 ## Referencias rapidas
 
-{/* TODO: agregar links reales */}
+<!-- TODO: agregar links reales -->
 
 - **Figma:** pendiente
 - **Tickets:** pendiente

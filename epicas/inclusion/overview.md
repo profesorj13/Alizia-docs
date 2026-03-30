@@ -40,9 +40,9 @@ En 2021, el 61,86% de los estudiantes con discapacidad estaban escolarizados en 
 - Uso de materiales y herramientas en el aula
 - Autonomía y participación en las actividades escolares
 
-<Warning>
-Estas dificultades no afectan únicamente a estudiantes con diagnóstico o discapacidad, sino también a muchos otros cuyas trayectorias están atravesadas por factores socioambientales, emocionales o contextuales.
-</Warning>
+> **Atención**
+>
+> Estas dificultades no afectan únicamente a estudiantes con diagnóstico o discapacidad, sino también a muchos otros cuyas trayectorias están atravesadas por factores socioambientales, emocionales o contextuales.
 
 ## La solución: un ecosistema de inclusión
 

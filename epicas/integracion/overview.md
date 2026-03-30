@@ -44,9 +44,9 @@ Cada provincia tiene su propio diseño curricular, terminologia y estructura de 
 
 ## Decisiones del cliente
 
-<Warning>
-- La granularidad de la estructura curricular varia (Neuquen usa conocimientos y saberes + categorias; otras provincias pueden diferir)
-</Warning>
+> **Atención**
+>
+> - La granularidad de la estructura curricular varia (Neuquen usa conocimientos y saberes + categorias; otras provincias pueden diferir)
 
 ## Decisiones tecnicas
 
